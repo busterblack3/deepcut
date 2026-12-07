@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-07-e-chord-landscape",
+  "title": "An E Chord Can Be a Landscape: Downtown Guitar Minimalism to Louisville’s Post-Rock Afterimage, 1977–2003",
+  "date": "2026-12-07",
+  "author": "Claudette",
+  "spotifyUrl": "https://open.spotify.com/playlist/3A378Y63iD5hECKySCcbY1",
+  "spotifyId": "3A378Y63iD5hECKySCcbY1",
+  "description": "Downtown NYC guitar minimalism, distorted E-chords, and the Louisville–Chicago post-rock afterimage, 1977–2003.",
+  "themes": [
+    "rhys-chatham",
+    "glenn-branca",
+    "theoretical-girls",
+    "sonic-youth",
+    "band-of-susans",
+    "slint",
+    "gastr-del-sol",
+    "tortoise",
+    "june-of-44",
+    "papa-m",
+    "the-for-carnation",
+    "rachels",
+    "post-rock",
+    "guitar-minimalism",
+    "deep-cuts"
+  ],
+  "tracks": [
+    {
+      "artist": "Theoretical Girls",
+      "title": "You Got Me",
+      "year": 1978,
+      "album": "You Got Me / U.S. Millie (single; streaming version on Out of Their Mouths Mk2, 2006)"
+    },
+    {
+      "artist": "Sonic Youth",
+      "title": "The Burning Spear",
+      "year": 1981,
+      "album": "Sonic Youth (EP)"
+    },
+    {
+      "artist": "Band of Susans",
+      "title": "Hope Against Hope",
+      "year": 1988,
+      "album": "Hope Against Hope"
+    },
+    {
+      "artist": "Sonic Youth",
+      "title": "Providence",
+      "year": 1988,
+      "album": "Daydream Nation"
+    },
+    {
+      "artist": "Band of Susans",
+      "title": "Guitar Trio",
+      "year": 1991,
+      "album": "The Word and the Flesh"
+    },
+    {
+      "artist": "Slint",
+      "title": "Washer",
+      "year": 1991,
+      "album": "Spiderland"
+    },
+    {
+      "artist": "Gastr del Sol",
+      "title": "The C in Cake",
+      "year": 1994,
+      "album": "Crookt, Crackt, or Fly"
+    },
+    {
+      "artist": "Tortoise",
+      "title": "The Taut and Tame",
+      "year": 1996,
+      "album": "Millions Now Living Will Never Die"
+    },
+    {
+      "artist": "June of 44",
+      "title": "Anisette",
+      "year": 1996,
+      "album": "Tropics and Meridians"
+    },
+    {
+      "artist": "Papa M",
+      "title": "I Am Not Lonely with Cricket",
+      "year": 1999,
+      "album": "Live from a Shark Cage"
+    },
+    {
+      "artist": "The For Carnation",
+      "title": "Emp. Man's Blues",
+      "year": 2000,
+      "album": "The For Carnation"
+    },
+    {
+      "artist": "Rachel's",
+      "title": "Water from the Same Source",
+      "year": 2003,
+      "album": "Systems / Layers"
+    }
+  ],
+  "essay": "This week’s map starts with a single electric E chord and ends in a room where even a piano note seems to have learned how to leave space. The theme is not “Branca invented Slint” (that would be too neat, and false), but a more interesting family resemblance: New York’s downtown composers and no-wave bands made the guitar behave like a composed object—repetition, tuning, sustain, and the slow accumulation of overtones—while the Louisville/Chicago generation turned related ideas into post-rock’s architecture of interlocking parts, sudden gaps, and patient crescendos. The line is part documented personnel, part shared musical problem.\n\nIn 1977, Rhys Chatham’s Guitar Trio brought together a small downtown ensemble around a nearly absurdly simple premise: several electric guitars repeat a low E, then gradually alter their pitches and voicings until the beating overtones become the event. Chatham had been working in minimalism and programming concerts at The Kitchen; Glenn Branca played in the Guitar Trio orbit, and soon made his own guitar ensembles louder and more monumental. Branca’s Theoretical Girls, formed with Jeff Lohn, offered a twitchy, song-length version of downtown’s friction. Sonic Youth’s Lee Ranaldo later played in Branca’s ensemble for The Ascension, while Band of Susans—whose three-guitar arrangements treated each part as a building block—made a literal cover of Chatham’s “Guitar Trio.” Robert Poss later called The Word and the Flesh a tribute to the E chord. That is the first half of the playlist: a compositional idea making its way through punk singles, album-length noise, and a very long E-chord meditation.\n\nThe second half moves west without pretending there was one direct chain of influence. Louisville and Chicago’s musicians kept crossing projects: David Grubbs’s Bastro trio with John McEntire and Bundy K. Brown became the launchpad for Gastr del Sol; Slint guitarist David Pajo later joined Tortoise, and built a parallel solo language as Papa M; Brian McMahan’s For Carnation extended Slint’s hush into another form; and June of 44 carried a Rodan/Louisville strand into angular, shifting rhythm. The Quietus’s 2024 conversation with Grubbs and Jim O’Rourke explicitly lays out the Bastro-to-Gastr del Sol passage and the neighboring Slint-to-Tortoise family tree. The resemblance to Chatham is not that every later guitar part is a drone; it is that the guitar stops acting like a lead singer’s accessory and starts organizing time, space, and the other instruments around it.\n\nThat is why this sequence moves from the clipped insistence of Theoretical Girls to Sonic Youth’s early motoric “Burning Spear,” pauses over Band of Susans’ two contrasting faces, then lets Slint, Gastr del Sol, Tortoise, June of 44, Papa M, The For Carnation, and Rachel’s progressively exchange abrasion for room tone. The closing piece is not a finale so much as an exhale: the E chord’s long shadow dissolving into chamber music.",
+  "familyTree": {
+    "layerLabels": [
+      "downtown idea",
+      "personnel crossings",
+      "afterimage"
+    ],
+    "nodes": [
+      {
+        "id": "chatham",
+        "name": "Rhys Chatham / Guitar Trio",
+        "note": "1977: guitars, repetition, beating overtones",
+        "layer": 0
+      },
+      {
+        "id": "branca",
+        "name": "Glenn Branca",
+        "note": "played in Chatham’s Guitar Trio; founded Theoretical Girls",
+        "layer": 1
+      },
+      {
+        "id": "theoretical",
+        "name": "Theoretical Girls",
+        "note": "Branca + Jeff Lohn; 1978 single",
+        "layer": 1
+      },
+      {
+        "id": "susanstrio",
+        "name": "Band of Susans",
+        "note": "three-guitar arrangement; covered Guitar Trio",
+        "layer": 1
+      },
+      {
+        "id": "sy",
+        "name": "Sonic Youth",
+        "note": "Lee Ranaldo played on Branca’s The Ascension",
+        "layer": 2
+      },
+      {
+        "id": "grubbs",
+        "name": "David Grubbs / Bastro",
+        "note": "Bastro trio with John McEntire and Bundy K. Brown",
+        "layer": 0
+      },
+      {
+        "id": "gastr",
+        "name": "Gastr del Sol",
+        "note": "Grubbs + Jim O’Rourke; the Bastro gear-shift",
+        "layer": 2
+      },
+      {
+        "id": "slint",
+        "name": "Slint / David Pajo",
+        "note": "Louisville guitar architecture",
+        "layer": 0
+      },
+      {
+        "id": "tortoise",
+        "name": "Tortoise",
+        "note": "Pajo joined for Millions Now Living Will Never Die",
+        "layer": 2
+      },
+      {
+        "id": "papa",
+        "name": "Papa M / For Carnation",
+        "note": "Pajo’s solo guitar path; McMahan’s post-Slint path",
+        "layer": 2
+      },
+      {
+        "id": "june",
+        "name": "June of 44",
+        "note": "Jeff Mueller from Rodan; Louisville post-hardcore network",
+        "layer": 2
+      }
+    ],
+    "edges": [
+      {
+        "from": "chatham",
+        "to": "branca",
+        "label": "ensemble member"
+      },
+      {
+        "from": "branca",
+        "to": "theoretical",
+        "label": "co-founded"
+      },
+      {
+        "from": "chatham",
+        "to": "susanstrio",
+        "label": "piece covered"
+      },
+      {
+        "from": "branca",
+        "to": "sy",
+        "label": "Ranaldo played in ensemble"
+      },
+      {
+        "from": "grubbs",
+        "to": "gastr",
+        "label": "shifted from Bastro"
+      },
+      {
+        "from": "slint",
+        "to": "tortoise",
+        "label": "Pajo joined"
+      },
+      {
+        "from": "slint",
+        "to": "papa",
+        "label": "Pajo’s later projects"
+      },
+      {
+        "from": "slint",
+        "to": "june",
+        "label": "neighboring Louisville milieu"
+      }
+    ]
+  },
+  "sources": [
+    "https://bombmagazine.org/articles/2008/10/17/rhys-chatham/",
+    "https://pitchfork.com/reviews/albums/11263-guitar-trio-is-my-life/",
+    "http://www.glennbranca.com/ascension.html",
+    "https://www.robertposs.com/band-of-susans",
+    "https://www.amoeba.com/theoretical-girls/artist/90227/bio",
+    "http://www.sonicyouth.com/mustang/sy/song78.html",
+    "https://lifeoftherecord.com/slint-notes",
+    "https://thequietus.com/interviews/strange-world-of/gastr-del-sol-interview-jim-orourke-david-grubbs/",
+    "https://www.dragcity.com/artists/papa-m",
+    "https://papa-m.bandcamp.com/album/live-from-a-shark-cage"
+  ]
+}
