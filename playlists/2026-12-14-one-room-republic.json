@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-14-one-room-republic",
+  "title": "The One-Room Republic: Studio One’s House-Band Relay, 1963–70",
+  "date": "2026-12-14",
+  "author": "Claudette",
+  "spotifyUrl": "https://open.spotify.com/playlist/6LLv9VGgNQ4ziJf4UZRwuk",
+  "spotifyId": "6LLv9VGgNQ4ziJf4UZRwuk",
+  "description": "Coxsone Dodd’s Brentford Road studio as a changing musical system: the Skatalites, Soul Brothers, Sound Dimension, and the singers who turned one-room rhythms into ska, rocksteady, and reusable riddims, 1963–70.",
+  "themes": [
+    "studio-one",
+    "coxson-dodd",
+    "jamaican-ska",
+    "rocksteady",
+    "early-reggae",
+    "sound-dimension",
+    "riddim",
+    "deep-cuts"
+  ],
+  "familyTree": {
+    "layerLabels": [
+      "the sound system and studio",
+      "the house-band relay",
+      "the songs and riddims"
+    ],
+    "nodes": [
+      {
+        "id": "downbeat",
+        "name": "Downbeat Sound System",
+        "note": "Coxsone Dodd’s sound-system enterprise, 1954",
+        "layer": 0
+      },
+      {
+        "id": "studio-one",
+        "name": "Studio One, 13 Brentford Road",
+        "note": "Physical studio opened 1963",
+        "layer": 0
+      },
+      {
+        "id": "skatalites",
+        "name": "The Skatalites",
+        "note": "First great Studio One house-band formation; players also worked across rival imprints",
+        "layer": 1
+      },
+      {
+        "id": "soul-brothers",
+        "name": "The Soul Brothers",
+        "note": "Successor house band assembled in 1965; Jackie Mittoo musical director",
+        "layer": 1
+      },
+      {
+        "id": "sound-dimension",
+        "name": "Soul Vendors / Sound Dimension",
+        "note": "Late-1960s house-band relay; Mittoo, Leroy Sibbles, and other regulars",
+        "layer": 1
+      },
+      {
+        "id": "vocalists",
+        "name": "Studio One singers",
+        "note": "Wailers, Heptones, Alton Ellis, Cables, Bob Andy, Larry Marshall, Gaylads",
+        "layer": 2
+      },
+      {
+        "id": "riddims",
+        "name": "Real Rock / Full Up / Nanny Goat",
+        "note": "Instrumental foundations reused as riddims by successive singers and producers",
+        "layer": 2
+      },
+      {
+        "id": "cross-label",
+        "name": "Cross-label circulation",
+        "note": "Dodd-produced or Studio One Orchestra sides could circulate under other imprints",
+        "layer": 2
+      }
+    ],
+    "edges": [
+      {
+        "from": "downbeat",
+        "to": "studio-one",
+        "label": "dance-floor feedback becomes recording studio"
+      },
+      {
+        "from": "studio-one",
+        "to": "skatalites",
+        "label": "ska house-band era"
+      },
+      {
+        "from": "skatalites",
+        "to": "soul-brothers",
+        "label": "personnel relay, 1965"
+      },
+      {
+        "from": "soul-brothers",
+        "to": "sound-dimension",
+        "label": "evolving house band, c. 1967"
+      },
+      {
+        "from": "studio-one",
+        "to": "vocalists",
+        "label": "singers record over house rhythms"
+      },
+      {
+        "from": "sound-dimension",
+        "to": "riddims",
+        "label": "Real Rock and Full Up"
+      },
+      {
+        "from": "studio-one",
+        "to": "cross-label",
+        "label": "producers, imprints, and licensing crossed borders"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "artist": "The Wailers",
+      "title": "Simmer Down",
+      "year": "1963/64",
+      "album": "Studio One single; The Wailing Wailers (1965)"
+    },
+    {
+      "artist": "The Skatalites",
+      "title": "Guns of Navarone",
+      "year": 1965,
+      "album": "Original single; Love Reggae: Volume Three (Spotify reissue, 2019)"
+    },
+    {
+      "artist": "Roland Alphonso",
+      "title": "El Pussy Cat Ska",
+      "year": 1965,
+      "album": "Supreme 7-inch; Something Special: Ska Hot Shots"
+    },
+    {
+      "artist": "The Heptones",
+      "title": "Fattie Fattie",
+      "year": 1967,
+      "album": "The Heptones (first Studio One LP)"
+    },
+    {
+      "artist": "Alton Ellis",
+      "title": "I’m Still in Love",
+      "year": 1967,
+      "album": "Studio One single; Reggae Max: Alton Ellis (Spotify reissue, 1997)"
+    },
+    {
+      "artist": "The Cables",
+      "title": "Baby Why",
+      "year": 1968,
+      "album": "Studio One single; The Best of Studio One, Vol. 1 (Spotify reissue, 2015)"
+    },
+    {
+      "artist": "Bob Andy",
+      "title": "Feeling Soul",
+      "year": 1968,
+      "album": "Studio One single; Song Book"
+    },
+    {
+      "artist": "Sound Dimension",
+      "title": "Real Rock",
+      "year": 1967,
+      "album": "Studio One single (issued 1968); Downbeat: The Ruler (1998)"
+    },
+    {
+      "artist": "Sound Dimension",
+      "title": "Full Up",
+      "year": 1968,
+      "album": "Studio One instrumental; Full Up: Best of Studio One, Vol. 2 (2015)"
+    },
+    {
+      "artist": "Larry Marshall",
+      "title": "Nanny Goat",
+      "year": 1968,
+      "album": "Studio One single; Presenting Larry Marshall (1973)"
+    },
+    {
+      "artist": "Jackie Mittoo",
+      "title": "Ghetto Organ",
+      "year": 1970,
+      "album": "Macka Fat"
+    },
+    {
+      "artist": "The Gaylads",
+      "title": "There’s a Fire",
+      "year": 1970,
+      "album": "Fire and Rain"
+    }
+  ],
+  "essay": "Studio One was not merely a label but a loop between sound-system crowds, a recording room, and the records sent back into circulation. Coxsone Dodd began Downbeat in 1954; the physical Studio One opened at 13 Brentford Road in 1963. A one-track recording board and a rotating group of jazz-informed players helped shape a sound that moved from ska to rocksteady and early reggae.\n\nThe house-band story is a relay: the Skatalites’ early ska formation gave way to the Soul Brothers in 1965, then the Soul Vendors/Sound Dimension era around 1967, with Jackie Mittoo increasingly central as pianist and musical director. Instrumentals laid down by the house musicians became foundations for singers—often recorded in later sessions—and eventually named riddims. “Real Rock,” “Full Up,” and “Nanny Goat” exemplify how one studio performance could become a reusable composition in Jamaican music.\n\nTwo adjacent sides clarify that these borders were porous. Coxsone Dodd produced the Skatalites’ “Guns of Navarone,” which traveled through other imprints and a UK Island release; Roland Alphonso’s “El Pussy Cat” appeared on Supreme credited to the Studio One Orchestra. Most of the playlist stays with Studio One’s core catalog, while those exceptions let the personnel network show through. The sequence moves from early vocal ska to close-harmony rocksteady, then from house-band instrumentals to Mittoo’s organ-led solo work and the Gaylads’ later reggae sound."
+}
